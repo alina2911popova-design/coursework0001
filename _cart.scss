@@ -1,0 +1,214 @@
+@keyframes pulseScale {
+  0% {
+    transform: scale(1) translateY(0);
+  }
+  40% {
+    transform: scale(1.2) translateY(-15px); 
+  }
+  100% {
+    transform: scale(1) translateY(0);      
+  }
+}
+
+.top-cart{
+    height: 400px;
+    background-image: url(img/topcart.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.heading-big{
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 70px;
+    margin-top: 127px;
+    color: white;
+}
+
+.cart{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: $gap;
+    margin-top: 64px;
+    grid-template-areas: 
+    "content form";
+
+    &__content{
+        grid-column: span 8;
+        grid-area: content;
+        min-width: 786px;
+    }
+
+    &__name-box{
+        display: flex;
+        justify-content: space-between;
+        padding-bottom: 14px;
+    }
+
+    &__item{
+        border-top: 0.5px solid #cacdd8;
+        padding-top: 25px;
+        padding-bottom: $gap;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    &__left{
+        display: flex;
+        gap: $gap;
+    }
+
+    &__info{
+        width: 276px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+        
+    &__price{
+        font-weight: 500;
+        font-size: 16px;
+        color: #050505;
+    }
+
+    &__href{
+        font-size: 14px;
+        font-weight: 400;
+        color: #000000
+    }
+    
+
+    &__top{
+            font-weight: 500;
+            font-size: 24px;
+        }
+    
+    &__text{
+            color: #888888;
+            font-weight: 400px;
+            font-size: 14px;
+        }
+
+
+    &__link-box{
+        display: flex;
+        gap: 30px;
+    }
+
+    &__value{
+        background: #f7f6f6;
+        border-radius: 6px;
+        font-weight: 600;
+        font-size: 14px;
+        height: 51px;
+        width: 71px;
+        border: none;
+        padding: 11px 24px 13px 24px;
+    }
+}
+
+.buttons{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 7px;
+
+    &__clear{
+        border: 1px solid #040404;
+        border-radius: 50px;
+        width: 166px;
+        height: 37px;
+        padding: 11px 25px;
+        background-color: white;
+        font-weight: 400;
+        font-size: 12px;
+    }
+
+    &__continue{
+        border: 1px solid #040404;
+        border-radius: 50px;
+        width: 163px;
+        height: 37px;
+        padding: 11px 6px;
+        background-color: $color-text;
+        font-weight: 400;
+        font-size: 12px;
+    }
+
+    &__continue:hover{
+    background: #000000;
+    color:$color-text;
+    outline: none;
+    transition: all 1s;
+}
+}
+
+.form{
+    background: #f7f6f6;
+    border-radius: 20px;
+    height: 556px;
+    grid-column: span 4;
+    grid-area: form;
+
+    &__top{
+        font-weight: 700;
+        font-size: 24px;
+        text-align: center;
+        margin-top: 42px;
+    }
+
+    &__inputs{
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        margin-top: 40px;
+        margin-left: 30px;
+        margin-right: 30px;
+        color: #000000;     
+    }
+
+        &__input{
+            border: none;
+            outline: none;
+            background-color: #f7f6f6;
+            font-weight: 400;
+            font-size: 14px;
+            border-bottom: 0.5px solid #CACDD8;
+        }
+
+        &__totals{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            margin-top: 64px;
+            gap: 10px;
+        }
+
+        &__total1{
+            font-weight: 400;
+            font-size: 24px;
+        }
+
+        &__total2{
+            font-weight: 500;
+            font-size: 24px;
+        }
+
+        &__button{
+            border: 1px solid #040404;
+            border-radius: 20px;
+            width: 319px;
+            height: 40px;
+            margin-top: 18px;
+            margin-left: 30px;
+            margin-right: 30px;
+            background-color: #F7F6F6;
+            font-weight: 400;
+            font-size: 16px;
+            animation: pulseScale 1.5s ease 1;
+        }
+}
+
+
